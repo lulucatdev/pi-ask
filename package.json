@@ -1,0 +1,23 @@
+{
+  "name": "pi-ask",
+  "version": "0.1.0",
+  "description": "Second-opinion pi skills: ask Claude, Codex (OpenAI), and Gemini from within pi.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lulucatdev/pi-ask.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi-skill",
+    "claude",
+    "codex",
+    "gemini",
+    "second-opinion"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  }
+}
